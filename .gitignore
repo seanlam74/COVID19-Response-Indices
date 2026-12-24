@@ -6,8 +6,6 @@ outputs/
 
 # Data files
 *.csv
-*.xlsx
-*.xls
 *.parquet
 *.pkl
 *.pickle
